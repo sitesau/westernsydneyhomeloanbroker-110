@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1092,
+  "structure": "umbrella",
+  "slug": "westernsydneyhomeloanbroker-110",
+  "project": "mortgage-broker-western-sydney-how-to-choose-421b8d2675ba532a43",
+  "parent_t1_ref": "westernsydneyhomeloanbroker-154",
+  "node_role": "feeder",
+  "money_target": "westernsydneyhomeloanbroker.com.au",
+  "primary_kw": "mortgage broker western sydney how to choose",
+  "intended_url": "https://sites-e470-2.web.app/mortgage-broker-western-sydney-how-to-choose-421b8d2675ba532a43/",
+  "tier": "T2",
+  "writeback_nonce": "06f82400de6ee16f",
+  "links": [
+    {
+      "target_url": "http://mortgage-broker-western-sydney-investment-367eb6d5ba755c2c4e037.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "mortgage broker western sydney investment explained",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
